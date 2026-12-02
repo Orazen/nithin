@@ -40,6 +40,8 @@ export const SITE = {
   layers: 248,
 };
 
+export const TEAM = SITE.team;
+
 /** Technologies listed in Nithin's public skills profile. */
 export const CLIENTS = [
   "Python",
